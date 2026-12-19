@@ -1,3 +1,8 @@
+## 0.1.4
+- Update atvloadly to v0.9.2 with PlumeSign v2.7.1-patch.19 and upstream Apple login and signing fixes.
+- Keep the same storage, options, port and pairing records. Back up the add-on before updating.
+- The Anisette server is unchanged. An outage at that service can still prevent signing.
+
 ## 0.1.3
 - Update the bundled atvloadly to v0.8.1 (released 2026-10-27).
 - Pin the upstream multi-architecture image by tag and digest, so updates no longer depend on a cached `latest` image.

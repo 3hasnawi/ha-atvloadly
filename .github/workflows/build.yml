@@ -13,7 +13,7 @@ jobs:
       - name: Build the add-on image as Home Assistant would
         run: docker build -t atvloadly-addon atvloadly
       - name: Verify the bundled atvloadly version
-        run: docker run --rm --entrypoint /usr/bin/atvloadly atvloadly-addon --version | grep -F '0.8.1'
+        run: docker run --rm --entrypoint /usr/bin/atvloadly atvloadly-addon --version | grep -F '0.9.2'
       - name: Start it and check D-Bus, Avahi and the web interface
         run: |
           docker run -d --name addon --network host --privileged atvloadly-addon

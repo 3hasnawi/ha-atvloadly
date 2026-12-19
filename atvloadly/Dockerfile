@@ -1,5 +1,5 @@
 # The upstream image already contains atvloadly, PlumeImpactor and usbmuxd2.
-FROM bitxeno/atvloadly:v0.8.1@sha256:1d0a795f01eacb9c13b8063e193567567bd909ce42b10605a5f871ba09be367e
+FROM bitxeno/atvloadly:v0.9.2@sha256:a520dd61d64658e29794136f29e8dd1652841f1ea5eead95112e1a76cec703a6
 
 # Home Assistant OS has no Avahi for add-ons, so this add-on brings its own D-Bus system bus and Avahi daemon;
 # atvloadly talks to Avahi over D-Bus to find the Apple TV.
